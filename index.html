@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lars - Bula Studio</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <div class="logo">Lars - Bula Studio</div>
+
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#portafolio">Portafolio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- HERO -->
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+
+                <h1>
+                    Diseño Visual & 
+                    <span class="highlight">
+                        Producción Musical
+                    </span>
+                </h1>
+
+                <p>
+                    Portafolio multimedia enfocado en diseño gráfico,
+                    branding creativo, producción musical y experiencias audiovisuales modernas.
+                </p>
+
+                <a href="#portafolio" class="btn">
+                    Explorar Portafolio
+                </a>
+
+            </div>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section id="servicios" class="services">
+
+            <h2>Servicios Creativos</h2>
+
+            <div class="services-container">
+
+                <div class="service-card">
+                    <h3>Diseño Gráfico</h3>
+
+                    <p>
+                        Creación de identidad visual, branding,
+                        piezas publicitarias y contenido digital moderno.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Producción Musical</h3>
+
+                    <p>
+                        Producción de beats, mezcla de audio y música personalizada
+                        para contenido digital y artistas.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Servicios DJ</h3>
+
+                    <p>
+                        Ambientación para batallas de freestyle,
+						musica para eventos, cumpleaños, bodas o
+						cualquier tipo de fecha festiva.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PORTAFOLIO -->
+        <section id="portafolio" class="portfolio">
+
+            <h2>Proyectos Destacados</h2>
+
+            <div class="portfolio-grid">
+
+                <div class="portfolio-item">
+                    <img src="img/iconos/logo.png" alt="Proyecto Branding">
+
+                    <div class="overlay">
+                        <p>Branding Urbano</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <img src="img/proyectos/produccion.jpeg" alt="Proyecto Musical">
+
+                    <div class="overlay">
+                        <p>Producción Musical & Grabación de audio</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <img src="img/proyectos/show dj.jpeg" alt="Proyecto DJ">
+
+                    <div class="overlay">
+                        <p>Eventos DJ - Batallas de Freestyle</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SOBRE MI -->
+        <section id="sobre-mi" class="about">
+
+            <h2>Sobre mí</h2>
+
+            <div class="about-content">
+
+                <p>
+                    Soy un creativo multimedia apasionado por combinar diseño visual,
+                    música y tecnología para crear experiencias digitales únicas.
+                </p>
+
+                <p>
+                    Manejo herramientas de diseño, edición y producción musical para desarrollar
+                    proyectos modernos con identidad propia.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="contact">
+
+            <h2>Hablemos de tu proyecto</h2>
+
+            <form action="#" method="post">
+
+                <input 
+                    type="text" 
+                    name="nombre" 
+                    placeholder="Tu nombre"
+                    required
+                >
+
+                <input 
+                    type="email" 
+                    name="email" 
+                    placeholder="Tu correo"
+                    required
+                >
+
+                <textarea 
+                    name="mensaje"
+                    rows="5"
+                    placeholder="Cuéntame tu idea..."
+                ></textarea>
+
+                <button type="submit" class="btn">
+                    Enviar mensaje
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Lars - Bula Studio - Todos los derechos reservados.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+	
+<div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <div id="caption"></div>
+</div>
+
+</body>
+</html>
